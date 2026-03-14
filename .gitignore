@@ -1,3 +1,5 @@
 venv
 pyproject.toml
 uv.lock
+__pycache__/
+kirana_demo.db
